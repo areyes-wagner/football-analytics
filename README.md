@@ -4,7 +4,7 @@ Data-driven analysis of football teams and players, with a focus on separating s
 
 ## What's here
 
-- **`fundamentos/`**: a written guide to football statistics (basics, xG and expected metrics, player stats, avoiding misleading conclusions, glossary).
+- **`fundamentals/`**: a written guide to football statistics. Available in [English](fundamentals/football-statistics-guide.en.md) and [Español](fundamentals/football-statistics-guide.es.md).
 - **`posts/`**: case studies and analyses, one per file.
 - **`notebooks/`**: the code behind each post.
 - **`data/`**: datasets or instructions to download them.
